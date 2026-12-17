@@ -1,0 +1,16 @@
+{
+  "name": "u-bryanphan-the-funniest-2030-prediction-in-one-line",
+  "version": "1.0.0",
+  "description": "MakeFun competition entry: pump.fun-6h-paper style trading bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "u-bryanphan",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5"
+  }
+}

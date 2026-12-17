@@ -1,0 +1,24 @@
+Files and directories found under the specified paths:
+
+Path 1: C:\Users\kz998\Desktop\MakeFun4B\work\u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1\bot
+- .git/ (git repository)
+  - HEAD (points to refs/heads/master)
+  - config (git configuration)
+  - objects/ (git object store)
+    - info/ (directory)
+    - pack/ (directory)
+  - refs/ (references directory)
+    - heads/ (branch references directory)
+- src/ (source code directory)
+  - index.js (main trading bot script - Pump.fun-6h-paper style)
+- package.json (project configuration)
+
+Path 2: C:\Users\kz998\Desktop\MakeFun4B\work\u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1
+- Parent directory containing the bot subfolder
+- No additional files found beyond the bot directory
+
+Key project details:
+- MakeFun competition entry: pump.fun-6h-paper style trading bot
+- Dependencies: axios, dotenv
+- Paper trading mode enabled by default
+- 6-hour trading interval
